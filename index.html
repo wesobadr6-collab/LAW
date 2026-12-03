@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="موسوعة ألف سؤال وجواب لبيان الصواب للعاملين بوزارة الموارد المائية والري - قانون 147 لسنة 2021 ولائحته التنفيذية" />
+  <title>موسوعة ألف سؤال وجواب لبيان الصواب | وزارة الموارد المائية والري</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-light: #dff2fc;
+      --bg-mid: #cdebfb;
+      --bg-soft: #eaf6fd;
+      --surface: rgba(255, 255, 255, 0.88);
+      --surface-solid: #ffffff;
+      --primary: #0277bd;
+      --primary-dark: #01579b;
+      --primary-soft: #e1f5fe;
+      --accent: #00838f;
+      --text-main: #0f2942;
+      --text-muted: #45627d;
+      --border: rgba(2, 119, 189, 0.18);
+      --shadow: 0 10px 28px rgba(1, 87, 155, 0.10);
+      --highlight: #fff59d;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Cairo', Tahoma, Arial, sans-serif;
+      background: linear-gradient(160deg, var(--bg-soft) 0%, var(--bg-light) 48%, var(--bg-mid) 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+      line-height: 1.8;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: #fff;
+      border-radius: 20px;
+      padding: 26px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.35rem, 2.8vw, 2rem);
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .hero p {
+      font-size: 0.96rem;
+      opacity: 0.94;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .meta-pill {
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 5px 12px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+    }
+
+    .card {
+      background: var(--surface);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chat-box {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .chat-box input {
+      flex: 1 1 260px;
+      padding: 12px 16px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.98rem;
+      background: #fff;
+      color: var(--text-main);
+    }
+
+    .chat-box input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(2, 119, 189, 0.15);
+    }
+
+    .btn {
+      border: none;
+      border-radius: 12px;
+      padding: 10px 18px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover { background: var(--primary-dark); }
+
+    .btn-soft {
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      border: 1px solid var(--border);
+    }
+
+    .btn-soft:hover { background: #b3e5fc; }
+
+    .quick-topics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .topic-chip {
+      background: var(--surface-solid);
+      border: 1px solid var(--border);
+      color: var(--primary-dark);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.83rem;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .topic-chip:hover {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .chat-result {
+      margin-top: 14px;
+      background: #fff;
+      border-right: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 14px 16px;
+      display: none;
+    }
+
+    .chat-result.active { display: block; }
+
+    .match-badge {
+      display: inline-block;
+      background: #e0f2f1;
+      color: #00695c;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .search-input {
+      flex: 1 1 300px;
+      padding: 11px 15px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: #fff;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      white-space: nowrap;
+      padding: 7px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .qa-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .qa-item {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: box-shadow 0.2s;
+    }
+
+    .qa-item:hover {
+      box-shadow: 0 6px 18px rgba(2, 119, 189, 0.12);
+    }
+
+    .qa-header {
+      padding: 14px 16px;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      background: rgba(234, 246, 253, 0.55);
+    }
+
+    .q-num {
+      background: var(--primary);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 3px 10px;
+      border-radius: 8px;
+      white-space: nowrap;
+      margin-top: 2px;
+    }
+
+    .q-text {
+      flex: 1;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text-main);
+    }
+
+    .q-chapter {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      display: block;
+      margin-top: 3px;
+    }
+
+    .qa-body {
+      padding: 14px 18px 16px;
+      border-top: 1px solid var(--border);
+      display: none;
+      white-space: pre-line;
+      color: #16324f;
+      font-size: 0.96rem;
+    }
+
+    .qa-item.open .qa-body { display: block; }
+
+    .qa-actions {
+      margin-top: 12px;
+      display: flex;
+      gap: 8px;
+      justify-content: flex-end;
+    }
+
+    mark {
+      background: var(--highlight);
+      padding: 0 3px;
+      border-radius: 4px;
+    }
+
+    dialog {
+      border: none;
+      border-radius: 18px;
+      max-width: 680px;
+      width: 92%;
+      margin: auto;
+      padding: 22px;
+      background: #f5fbff;
+      color: var(--text-main);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    }
+
+    dialog::backdrop {
+      background: rgba(1, 55, 100, 0.45);
+      backdrop-filter: blur(3px);
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 170px;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      font-family: inherit;
+      font-size: 0.92rem;
+      margin: 10px 0;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <span class="hero-badge">قانون الموارد المائية والري رقم ١٤٧ لسنة ٢٠٢١ ولائحته التنفيذية</span>
+      <h1>موسوعة ألف سؤال وجواب لبيان الصواب للعاملين بوزارة الموارد المائية والري</h1>
+      <p>إعداد: المهندس / محمود عبد الستار عبد العليم بدر — نائب رئيس مصلحة الري سابقاً ومستشار الوزارة</p>
+      <div class="hero-meta">
+        <span class="meta-pill" id="totalCountPill">عدد الأسئلة المدرجة: 0 سؤال</span>
+        <span class="meta-pill">نطاق الموسوعة: س ١ حتى س ١٠٠٠</span>
+        <span class="meta-pill">نصوص الأسئلة والأجوبة فقط</span>
+      </div>
+    </header>
+
+    <!-- البوكس الحواري القانوني -->
+    <section class="card" aria-label="المستشار القانوني للموسوعة">
+      <div class="section-title">
+        <span>البوكس الحواري القانوني (اسأل برقم السؤال أو الموضوع)</span>
+        <button class="btn btn-soft" type="button" onclick="document.getElementById('importModal').showModal()">+ إضافة / استيراد أسئلة (حتى س ١٠٠٠)</button>
+      </div>
+      <div class="chat-box">
+        <input type="text" id="chatInput" placeholder="اكتب رقم السؤال (مثل: س 19) أو استفسارك (مثل: المنطقة المقيدة، زراعة الأرز، آلات الرفع)..." onkeydown="if(event.key==='Enter') askEncyclopedia()" />
+        <button class="btn btn-primary" type="button" onclick="askEncyclopedia()">بحث عن الإجابة</button>
+      </div>
+      <div class="quick-topics">
+        <button class="topic-chip" onclick="quickAsk('س 19')">حد حرم النهر (س 19)</button>
+        <button class="topic-chip" onclick="quickAsk('المنطقة المقيدة')">المنطقة المقيدة</button>
+        <button class="topic-chip" onclick="quickAsk('جداول المطارفة')">جداول المطارفة</button>
+        <button class="topic-chip" onclick="quickAsk('زراعة الأرز')">زراعة الأرز المخالفة</button>
+        <button class="topic-chip" onclick="quickAsk('آلات رفع المياه')">آلات رفع المياه</button>
+        <button class="topic-chip" onclick="quickAsk('المياه الجوفية')">حفر الآبار الجوفية</button>
+        <button class="topic-chip" onclick="quickAsk('س 1000')">س 1000</button>
+      </div>
+      <div class="chat-result" id="chatResult"></div>
+    </section>
+
+    <!-- الفهرس والبحث الفوري -->
+    <section class="card">
+      <div class="toolbar">
+        <input type="search" id="liveSearch" class="search-input" placeholder="تصفية فورية في نصوص الأسئلة والأجوبة..." oninput="renderList()" />
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-soft" type="button" onclick="toggleAll(true)">فتح الكل</button>
+          <button class="btn btn-soft" type="button" onclick="toggleAll(false)">طي الكل</button>
+        </div>
+      </div>
+
+      <div class="tabs" id="chapterTabs"></div>
+      <div id="resultsSummary" style="font-size:0.86rem; color:var(--text-muted); margin-bottom:10px;"></div>
+      <div class="qa-list" id="qaList"></div>
+    </section>
+
+    <footer>
+      موسوعة ألف سؤال وجواب لبيان الصواب للعاملين بوزارة الموارد المائية والري — إصدار جاهز للنشر على GitHub Pages
+    </footer>
+  </div>
+
+  <!-- نافذة استيراد الأسئلة المتبقية حتى س 1000 -->
+  <dialog id="importModal">
+    <h3 style="color:var(--primary-dark); margin-bottom:6px;">استيراد نصوص أسئلة إضافية من الموسوعة (حتى س ١٠٠٠)</h3>
+    <p style="font-size:0.88rem; color:var(--text-muted);">
+      الصق النصوص المستخرجة من ملف الموسوعة بالصيغة القياسية (<code>س رقم – نص السؤال</code> متبوعاً بـ <code>ج – نص الإجابة</code>)، وسيتم فرزها تصاعدياً وحفظها تلقائياً في المتصفح.
+    </p>
+    <textarea id="bulkText" placeholder="مثال:
+س 329 – ما هي عقوبة حفر بئر جوفية بدون ترخيص؟
+ج – يعاقب بغرامة..."></textarea>
+    <div style="display:flex; gap:10px; justify-content:flex-end; flex-wrap:wrap;">
+      <button class="btn btn-soft" type="button" onclick="resetCustomData()">استعادة الافتراضي</button>
+      <button class="btn btn-soft" type="button" onclick="document.getElementById('importModal').close()">إغلاق</button>
+      <button class="btn btn-primary" type="button" onclick="importBulkQA()">حفظ وإدراج الأسئلة</button>
+    </div>
+  </dialog>
+
+  <script>
+    const BASE_QA = [
+      { id: 1, chapter: "مواد الإصدار", q: "هل قانون الموارد المائية والري الصادر بالقانون رقم ١٤٧ لسنة ٢٠٢١ من القوانين المكملة للدستور؟", a: "نعم هو من القوانين المكملة للدستور.\nحيث وافق مجلس النواب برئاسة المستشار حنفي جبالي، في جلسته المنعقدة يوم الثلاثاء الموافق ٢٧ / ٧ / ٢٠٢١ نهائيا على مشروع قانون مقدم من الحكومة بإصدار قانون الموارد المائية والري، وجاءت الموافقة بأغلبية ثلثي أعضاء المجلس، حيث إنه من القوانين المكملة للدستور، وفقًا لما نصت عليه المادة (٤٤) من دستور جمهورية مصر العربية ٢٠١٤م." },
+      { id: 2, chapter: "مواد الإصدار", q: "متى تم العمل بأحكام هذا القانون؟", a: "تم العمل بأحكام هذا القانون اعتبارًا من يوم ٢٧ / ١٠ / ٢٠٢١ وهو اليوم التالي لتاريخ نشر القانون بالجريدة الرسمية بالعدد ٤١ مكرر في ٢٦ أكتوبر سنة ٢٠٢١م." },
+      { id: 3, chapter: "مواد الإصدار", q: "هل يستمر العمل بالقانون رقم ١٢ لسنة ١٩٨٤ بإصدار قانون الري والصرف بعد صدور قانون الموارد المائية والري رقم ١٤٧ لسنة ٢٠٢١؟", a: "لا يتم العمل بالقانون رقم ١٢ لسنة ١٩٨٤، وفقًا لما نصت عليه المادة الثانية من مواد الإصدار لقانون الموارد المائية والري، مع إلغاء كل حكم يخالف أحكام قانون الموارد المائية والري." },
+      { id: 4, chapter: "مواد الإصدار", q: "هل استمر العمل باللائحة التنفيذية للقانون رقم ١٢ لسنة ١٩٨٤ بعد صدور قانون الموارد المائية والري رقم ١٤٧ لسنة ٢٠٢١؟", a: "نعم، استمر العمل باللوائح والقرارات القائمة وفقًا للقانون رقم ١٢ لسنة ١٩٨٤ في تاريخ العمل بهذا القانون، وبما لا يتعارض مع أحكامه، حتى صدور اللائحة التنفيذية لقانون الموارد المائية والري، التي صدرت بالقرار رقم ٨١ لسنة ٢٠٢٣ ونشرت بالجريدة الرسمية، العدد ٥٢ مكرر (هـ) بتاريخ ١٢ / ١ / ٢٠٢٣، وتم العمل باللائحة الجديدة في اليوم التالي لتاريخ النشر." },
+      { id: 5, chapter: "الباب الأول: التعريفات والأملاك العامة", q: "ما المقصود بالوزارة في أحكام هذا القانون؟", a: "هي الوزارة المختصة بشئون الموارد المائية والري، وفقًا للقرارات الصادرة من رئيس الجمهورية، وتشمل المصالح: (مصلحة الري - مصلحة الميكانيكا والكهرباء)، والهيئات: (الهيئة المصرية العامة لمشروعات الصرف - الهيئة المصرية العامة للسد العالي وخزان أسوان - الهيئة المصرية العامة لحماية الشواطئ - الهيئة المصرية العامة للمساحة) والمركز القومي للبحوث المائية والمعاهد التابعة له، والقطاعات التابعة لها: قطاع تنمية شمال سيناء - قطاع الموارد المائية والري بالوجه البحري - قطاع الموارد المائية والري بالوجه القبلي بالإضافة إلى ديوان عام الوزارة." },
+      { id: 13, chapter: "الباب الأول: التعريفات والأملاك العامة", q: "ما المقصود بالترعة والمصرف العام؟", a: "هو كل مجرى مُعَد للري أو الصرف، أنشأته الوزارة أو قامت بإدارته أو صيانته قبل تاريخ العمل بهذا القانون أو في تاريخ لاحق، وقد تمت إضافة هذا التعريف للقانون ١٤٧ لسنة ٢٠٢١ لسد الثغرة التي كانت موجودة بالقانون رقم ١٢ لسنة ١٩٨٤." },
+      { id: 19, chapter: "الباب الأول: التعريفات والأملاك العامة", q: "ما هو حد حرم النهر؟", a: "هو الحد الذي يمثل نهاية منطقة حرم النهر الممتدة حتى مسافة ٨٠ مترًا خارج خطي التهذيب من جانبي النهر، وأيضًا حتى ٨٠ مترًا من خط التهذيب في الجزر، وذلك في الحبس من خلف خزان أسوان وحتى المصب، فيما عدا المناطق المحدد لها خطوط تنظيم معتمدة فيعتبر حد الكورنيش العام المقام هو حرم النهر.\n• وتحدد منطقة حرم لبحيرة ناصر (حوض بحيرة ناصر) حتى مسافة ثلاثة كيلو مترات خارج خط كنتور (١٨٢,٠٠).\n• وتحدد منطقة حرم منخفضات توشكي بمسافة ٢٠٠ متر خارج خط كنتور (١٧٠,٠٠).\n• وحرم قناة مفيض توشكي بمسافة ٢٠٠ متر خارج خط كنتور (١٨٢,٠٠).\n• وحد حرم الحبس بين السد العالي وخزان أسوان بمسافة ٢٠٠ متر خارج خط كنتور (١٢٣,٠٠).\n• وتحدد منطقة حرم القناطر الرئيسية على نهر النيل وفرعيه حتى مسافة ١٥٠ مترًا خارج خط التهذيب، وبطول ٥٠٠ متر أمام القنطرة، و٥٠٠ متر خلف القنطرة." },
+      { id: 25, chapter: "الباب الأول: التعريفات والأملاك العامة", q: "ما هي المنطقة المحظورة؟", a: "هي المنطقة التي يحظر فيها إجراء أي أعمال أو منشآت وخلافه إلا لأعمال النفع العام بعد موافقة الوزارة، وتحدد بالمنطقة الواقعة خارج خطي التهذيب وحتى مسافة ٣٠ مترًا عند القطاع العرضي لمجرى نهر النيل وجزره الدائمة، وفي حالة بحيرة ناصر حتى مسافة كيلو مترين من خط كنتور (١٨٢,٠٠)." },
+      { id: 26, chapter: "الباب الأول: التعريفات والأملاك العامة", q: "ما هي المنطقة المقيدة؟", a: "هي المنطقة غير المسموح فيها إجراء أي أعمال أو أنشطة إلا بموافقة من الوزارة، وتشمل: المنطقة الواقعة خارج خط التهذيب في المسافة بين ٣٠ مترًا و٨٠ مترًا عند القطاع العرضي لمجرى نهر النيل وجزره الدائمة، وبالنسبة للمجاري المائية لمسافة ٢٠ مترًا خارج المنافع العامة كحد أقصى." },
+      { id: 126, chapter: "الباب الثاني: حقوق الانتفاع بالمساقي والمصارف الخاصة", q: "ما المقصود بجداول المطارفة؟", a: "جدول المطارفة هو جدول يتم وضعه لتوزيع مياه الري على المنتفعين سواء أكان مالكًا أم حائزًا أم مستأجرًا بحساب المدة الزمنية لحصة كل فرد، طبقًا لمساحته منسوبة إلى الزمام الكلي للمسقى خلال مدة المناوبة المقررة." },
+      { id: 165, chapter: "الباب الثالث: توزيع المياه ومآخذها وآلات الرفع", q: "ما هي موارد المياه في مصر؟", a: "تنحصر مصادر المياه في مصر في أربعة مصادر، وهي:\nالمورد الأول: نهر النيل، وتبلغ حصة مصر فيه ٥٥,٥ مليار متر مكعب في العام طبقًا لاتفاقية مصر والسودان عام ١٩٥٩م.\nالمورد الثاني: المياه الجوفية، وتقدر بحوالي ٢,٧ مليار متر مكعب في العام من الخزانات غير المتجددة.\nالمورد الثالث: السيول والأمطار، ويتم حصاد متوسط ما يقرب من ١,٣ مليار متر مكعب في العام.\nالمورد الرابع: تحلية مياه البحر، ويتم إنتاج ما يقرب من ٥٠٠ مليون متر مكعب.\nليصبح إجمالي المياه المتاحة حاليًا في مصر ٦٠ مليار متر مكعب سنويًا تقريبًا." },
+      { id: 173, chapter: "الباب الثالث: توزيع المياه ومآخذها وآلات الرفع", q: "ما هي الجهة المختصة بتحديد المساحات والمناطق المخصصة لزراعة الأرز سنويًا، وكذا أنواع المحاصيل ذات الاحتياجات المائية العالية؟", a: "تحدد بقرار من الوزير بالاتفاق مع الوزير المختص بشئون الزراعة واستصلاح الأراضي المساحات والمناطق المخصصة لزراعة الأرز سنويًا، وكذا أنواع المحاصيل ذات الاحتياجات المائية العالية، وينشر هذا القرار في جريدة الوقائع المصرية، وتحظر زراعتها في غير المساحات والمناطق المحددة بالقرار الوزاري." },
+      { id: 191, chapter: "الباب الثالث: توزيع المياه ومآخذها وآلات الرفع", q: "هل جميع آلات رفع المياه تخضع للترخيص من الوزارة أيا كان الغرض منها وأيا كان تصرفها أو موقعها؟", a: "لا يجوز بغير ترخيص من الوزارة إقامة أو تشغيل أي آلة رفع ثابتة أو متحركة تدار بإحدى الطرق الآلية (الميكانيكية أو الكهربائية) أو غيرها لرفع المياه أو صرفها على مجرى نهر النيل أو المجاري المائية أو شبكات الري والصرف العامة أو الخزانات؛ وبالتالي فإن جميع آلات رفع المياه تخضع للترخيص من الوزارة أيا كان الغرض منها وأيا كان تصرفها أو موقعها." },
+      { id: 213, chapter: "الباب الرابع: روابط مستخدمي المياه وتطوير الري", q: "ما هي السلطة المختصة المسئولة في الوزارة باعتماد إنشاء روابط مستخدمي المياه بالأراضي مقررة الري؟", a: "يكون رئيس الإدارة المركزية للموارد المائية والري للإقليم الواقع بدائرته زمام الرابطة أو مجلس المياه هو السلطة المختصة باعتماد إنشاء روابط مستخدمي المياه بالأراضي مقررة الري، والإشراف على روابط مستخدمي المياه، وتنظيم أسلوب مشاركتها، واعتماد نظمها الأساسية." },
+      { id: 256, chapter: "الباب الخامس: ري وصرف الأراضي الجديدة", q: "هل يجوز الترخيص بري أراض جديدة؟", a: "نعم، يجوز للوزارة الترخيص بري الأراضي الجديدة باتباع طرق الري المتطور، ومنها الري بالرش أو الري بالتنقيط، أو بأي أسلوب آخر للري تقره الوزارة في ضوء طبيعة التربة والتركيب المحصولي المقترح، وذلك بالتنسيق مع وزارة الزراعة واستصلاح الأراضي." },
+      { id: 280, chapter: "الباب السادس: حماية مجرى نهر النيل وجسوره", q: "هل يجوز الترخيص بإقامة أي مبانٍ أو منشآت أو إجراء أي أعمال في المنطقة المحظورة، وجسور نهر النيل وفرعيه؟", a: "يحظر إقامة أي مبانٍ أو منشآت أو إجراء أي أعمال في المنطقة المحظورة وجسور نهر النيل وفرعيه، ويستثنى من ذلك أعمال النفع العام وبعد موافقة وزارة الدفاع والإنتاج الحربي واللجنة العليا للتراخيص والاعتماد من الوزير مع الالتزام باشتراطات الوزارة، وذلك في مدة أقصاها ستون يومًا من تاريخ استيفاء الأوراق." },
+      { id: 314, chapter: "الباب السابع: المياه الجوفية", q: "هل يجوز لأجهزة الدولة، أو أجهزة الإدارة المحلية، أو أي جهة حكومية أو غير حكومية أو الأفراد، التصريح أو القيام بحفر آبار للمياه الجوفية سطحية كانت أو عميقة داخل أراضي الجمهورية؟", a: "يحظر على أجهزة الدولة، أو أجهزة الإدارة المحلية، أو أي جهة حكومية أو غير حكومية أو الأفراد، التصريح أو القيام بحفر آبار للمياه الجوفية سطحية كانت أو عميقة داخل أراضي الجمهورية، وألي غرض من أغراض الاستغلال إلا بترخيص من الوزارة وطبقًا للشروط التي تحددها." },
+      { id: 989, chapter: "الباب الثالث (معلومات عامة): أنظمة ووحدات القياس", q: "ما هي الحجوم المستخدمة في مصر؟", a: "اللتر = ١٠٠٠ سنتيمتر مكعب = ١ كيلو جرام من المياه.\nالصفيحة = ٢٠ لترًا\nالمتر المكعب = ١٠٠٠ لتر\nجالون إمبراطوري (الإنجليزي) = ٤,٥٤٦ لتر = ٢٧٧,٤٢ بوصة مكعبة\nالجالون الأمريكي من النفط = ٣,٧٨٥ لتر = ٢٣١ بوصة مكعبة\nبرميل النفط = ٤٢ جالون أمريكي = ١٥٩ لترًا\nالكيلو متر مكعب = مليار متر مكعب = ١٠٠٠,٠٠٠,٠٠٠ متر مكعب." },
+      { id: 999, chapter: "الباب الثالث (معلومات عامة): أنظمة ووحدات القياس", q: "ما هي وحدة الباسكال؟", a: "الباسكال (Pascal) هو وحدة قياس الضغط في النظام الدولي للوحدات (SI). وهو يعادل قوة مقدارها نيوتن واحد مؤثرة على مساحة متر مربع واحد. بعبارة أخرى، ١ باسكال = ١ نيوتن/متر مربع." },
+      { id: 1000, chapter: "الباب الثالث (معلومات عامة): أنظمة ووحدات القياس", q: "ما هي أسماء الأعداد بعد الألف والمليون؟", a: "هذه الأسماء السائدة في معظم الدول الأوروبية:\nالكيلو = الألف = ١٠٠٠ (واحد متبوع عن يمينه بثلاثة أصفار)\nالمليون = ١٠٠٠,٠٠٠ (ستة أصفار) = ألف كيلو\nالمليار = ١٠٠٠,٠٠٠,٠٠٠ (تسعة أصفار) = ألف مليون\nالبليون = (اثنا عشر صفرًا) = ألف مليار\nالبليار = (خمسة عشر صفرًا) = ألف بليون\nالترليون = (ثمانية عشر صفرًا) = ألف بليار\nالتريليار = (واحد وعشرون صفرًا)\nالكريليون = (أربعة وعشرون صفرًا)\nالكزيليار = (سبعة وعشرون صفرًا)\nالسنكليون = (ثلاثون صفرًا)\nالسنكليار = (ثلاثة وثلاثون صفرًا)\nالسيزيليون = (ستة وثلاثون صفرًا)\nالسيزيليار = (تسعة وثلاثون صفرًا)\nالسيتليون = (اثنان وأربعون صفرًا)\nالسيتليار = (خمسة وأربعون صفرًا)\nالويتليون = (ثمانية وأربعون صفرًا)\nالويتليار = (واحد وخمسون صفرًا)\nالتيفليون = (أربعة وخمسون صفرًا)\nالتيفليار = (سبعة وخمسون صفرًا)\nالديشليون = (ستون صفرًا)\nالديشليار = (ثلاثة وستون صفرًا)." }
+    ];
+
+    const STORAGE_KEY = "irrigation_encyclopedia_1000_v1";
+    let activeChapter = "الكل";
+    let qaData = [];
+
+    function normalizeArabic(text) {
+      return (text || "")
+        .replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d))
+        .replace(/[أإآ]/g, "ا")
+        .replace(/ى/g, "ي")
+        .replace(/ة/g, "ه")
+        .replace(/[\u064B-\u065F]/g, "")
+        .toLowerCase()
+        .trim();
+    }
+
+    function loadData() {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      const map = new Map();
+      BASE_QA.forEach(item => map.set(item.id, item));
+      if (saved) {
+        try {
+          JSON.parse(saved).forEach(item => map.set(item.id, item));
+        } catch (e) {}
+      }
+      qaData = Array.from(map.values()).sort((a, b) => a.id - b.id);
+      document.getElementById("totalCountPill").textContent = `عدد الأسئلة المدرجة: ${qaData.length} سؤال`;
+    }
+
+    function renderTabs() {
+      const chapters = ["الكل", ...new Set(qaData.map(x => x.chapter))];
+      const container = document.getElementById("chapterTabs");
+      container.innerHTML = chapters.map(ch => `
+        <button class="tab-btn ${ch === activeChapter ? 'active' : ''}" onclick="selectChapter('${ch.replace(/'/g, "\\'")}')">${ch}</button>
+      `).join("");
+    }
+
+    function selectChapter(ch) {
+      activeChapter = ch;
+      renderTabs();
+      renderList();
+    }
+
+    function scoreMatch(item, rawQuery) {
+      const qNorm = normalizeArabic(rawQuery);
+      if (!qNorm) return { score: 1, reason: "" };
+
+      const numMatch = qNorm.match(/(?:س|سؤال|رقم)?\s*(\d{1,4})/);
+      if (numMatch && Number(numMatch[1]) === item.id && qNorm.replace(/\D/g, "") === String(item.id)) {
+        return { score: 100, reason: `مطابقة مباشرة لرقم السؤال (س ${item.id})` };
+      }
+
+      const questionNorm = normalizeArabic(item.q);
+      const answerNorm = normalizeArabic(item.a);
+      const tokens = qNorm.split(/\s+/).filter(t => t.length > 1);
+      let score = 0;
+
+      if (questionNorm.includes(qNorm)) score += 65;
+      if (answerNorm.includes(qNorm)) score += 35;
+
+      let matchedTokens = 0;
+      tokens.forEach(tok => {
+        if (questionNorm.includes(tok)) { score += 14; matchedTokens++; }
+        else if (answerNorm.includes(tok)) { score += 6; matchedTokens++; }
+      });
+
+      if (score === 0) return { score: 0, reason: "" };
+      const pct = Math.min(99, Math.max(40, Math.round((matchedTokens / Math.max(1, tokens.length)) * 85 + (questionNorm.includes(qNorm) ? 14 : 0))));
+      return { score, reason: `نسبة الملاءمة: ${pct}% — تطابق في نص ${questionNorm.includes(qNorm) ? "السؤال" : "الموضوع والإجابة"}` };
+    }
+
+    function highlight(text, query) {
+      if (!query.trim()) return text;
+      const escaped = query.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      return text.replace(new RegExp(`(${escaped})`, 'gi'), '<mark>$1</mark>');
+    }
+
+    function renderList() {
+      const rawQuery = document.getElementById("liveSearch").value.trim();
+      let filtered = qaData.filter(item => activeChapter === "الكل" || item.chapter === activeChapter);
+
+      if (rawQuery) {
+        filtered = filtered
+          .map(item => ({ item, meta: scoreMatch(item, rawQuery) }))
+          .filter(x => x.meta.score > 0)
+          .sort((a, b) => b.meta.score - a.meta.score || a.item.id - b.item.id)
+          .map(x => x.item);
+      }
+
+      document.getElementById("resultsSummary").textContent = `عرض ${filtered.length} من أصل ${qaData.length} سؤال`;
+      const list = document.getElementById("qaList");
+
+      if (!filtered.length) {
+        list.innerHTML = `<div style="text-align:center; padding:24px; color:var(--text-muted);">لا توجد نتائج مطابقة لعبارة البحث الحالية.</div>`;
+        return;
+      }
+
+      list.innerHTML = filtered.map(item => `
+        <article class="qa-item ${rawQuery ? 'open' : ''}" id="card-${item.id}">
+          <div class="qa-header" onclick="document.getElementById('card-${item.id}').classList.toggle('open')">
+            <span class="q-num">س ${item.id}</span>
+            <div class="q-text">
+              ${highlight(item.q, rawQuery)}
+              <span class="q-chapter">${item.chapter}</span>
+            </div>
+          </div>
+          <div class="qa-body">
+            <strong>ج:</strong> ${highlight(item.a, rawQuery)}
+            <div class="qa-actions">
+              <button class="btn btn-soft" type="button" onclick="copyQA(${item.id}, this)">نسخ السؤال والإجابة</button>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function askEncyclopedia() {
+      const input = document.getElementById("chatInput").value.trim();
+      const box = document.getElementById("chatResult");
+      if (!input) return;
+
+      const ranked = qaData
+        .map(item => ({ item, meta: scoreMatch(item, input) }))
+        .filter(x => x.meta.score > 0)
+        .sort((a, b) => b.meta.score - a.meta.score || a.item.id - b.item.id);
+
+      box.classList.add("active");
+      if (!ranked.length) {
+        box.innerHTML = `<p>لم يتم العثور على سؤال مطابق تماماً لاستفسارك في الأسئلة المدرجة حالياً. جرّب البحث برقم السؤال أو إضافة بقية أسئلة الموسوعة من زر الاستيراد.</p>`;
+        return;
+      }
+
+      const top = ranked[0];
+      const related = ranked.slice(1, 4);
+      box.innerHTML = `
+        <span class="match-badge">${top.meta.reason}</span>
+        <h4 style="color:var(--primary-dark); margin-bottom:6px;">س ${top.item.id} – ${top.item.q}</h4>
+        <div style="white-space:pre-line; margin-bottom:10px;"><strong>ج:</strong> ${top.item.a}</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn btn-soft" type="button" onclick="jumpToCard(${top.item.id})">الانتقال للسؤال في الفهرس</button>
+          <button class="btn btn-soft" type="button" onclick="copyQA(${top.item.id}, this)">نسخ النص</button>
+        </div>
+        ${related.length ? `<div style="margin-top:12px; padding-top:10px; border-top:1px dashed var(--border); font-size:0.88rem;">
+          <strong>أسئلة أخرى ذات صلة:</strong>
+          <div class="quick-topics" style="margin-top:6px;">
+            ${related.map(r => `<button class="topic-chip" onclick="quickAsk('س ${r.item.id}')">س ${r.item.id}: ${r.item.q.slice(0, 48)}...</button>`).join("")}
+          </div>
+        </div>` : ""}
+      `;
+    }
+
+    function quickAsk(text) {
+      document.getElementById("chatInput").value = text;
+      askEncyclopedia();
+    }
+
+    function jumpToCard(id) {
+      activeChapter = "الكل";
+      document.getElementById("liveSearch").value = "";
+      renderTabs();
+      renderList();
+      const el = document.getElementById(`card-${id}`);
+      if (el) {
+        el.classList.add("open");
+        el.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }
+
+    function copyQA(id, btn) {
+      const item = qaData.find(x => x.id === id);
+      if (!item) return;
+      navigator.clipboard.writeText(`س ${item.id} – ${item.q}\nج – ${item.a}`);
+      const old = btn.textContent;
+      btn.textContent = "تم النسخ ✓";
+      setTimeout(() => btn.textContent = old, 1500);
+    }
+
+    function toggleAll(open) {
+      document.querySelectorAll(".qa-item").forEach(el => el.classList.toggle("open", open));
+    }
+
+    function importBulkQA() {
+      const raw = document.getElementById("bulkText").value;
+      const normalized = raw.replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d));
+      const pattern = /س\s*(\d{1,4})\s*[-–—:.]\s*([\s\S]*?)\n\s*ج\s*[-–—:.]\s*([\s\S]*?)(?=\n\s*س\s*\d{1,4}\s*[-–—:.]|$)/g;
+      let match, count = 0;
+      const existing = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+      const map = new Map(existing.map(x => [x.id, x]));
+
+      while ((match = pattern.exec(normalized)) !== null) {
+        const id = Number(match[1]);
+        if (id >= 1 && id <= 1000) {
+          map.set(id, {
+            id,
+            chapter: "أسئلة مضافة من الموسوعة",
+            q: match[2].trim(),
+            a: match[3].trim()
+          });
+          count++;
+        }
+      }
+
+      if (!count) {
+        alert("لم يتم التعرف على صيغة (س رقم – السؤال / ج – الإجابة). يرجى مراجعة النص.");
+        return;
+      }
+
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(map.values())));
+      document.getElementById("bulkText").value = "";
+      document.getElementById("importModal").close();
+      loadData();
+      renderTabs();
+      renderList();
+      alert(`تم إدراج وتحديث ${count} سؤال بنجاح.`);
+    }
+
+    function resetCustomData() {
+      localStorage.removeItem(STORAGE_KEY);
+      loadData();
+      renderTabs();
+      renderList();
+      document.getElementById("importModal").close();
+    }
+
+    loadData();
+    renderTabs();
+    renderList();
+  </script>
+</body>
+</html>
